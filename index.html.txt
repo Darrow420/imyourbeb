@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Real Matches Near You</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      padding: 20px;
+    }
+    .container {
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #6e6394;
+      font-size: 28px;
+    }
+    .sub {
+      color: #555;
+      margin-bottom: 20px;
+    }
+    .profiles {
+      display: flex;
+      justify-content: space-around;
+      margin-bottom: 20px;
+    }
+    .profiles img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+    }
+    .questionnaire {
+      text-align: left;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+    select, input[type="radio"] {
+      margin-bottom: 10px;
+    }
+    .btn {
+      background: #6e6394;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 10px;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn:hover {
+      background-color: #5a4e7f;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Find Real Matches Near You</h1>
+    <p class="sub">Join millions of people looking for their match today!</p>
+
+    <!-- Profiles -->
+    <div class="profiles">
+      <img src="https://placekitten.com/80/80" alt="Profile 1">
+      <img src="https://placekitten.com/80/80" alt="Profile 2">
+      <img src="https://placekitten.com/80/80" alt="Profile 3">
+    </div>
+
+    <!-- Questionnaire -->
+    <div class="questionnaire">
+      <label>Who are you looking for?</label>
+      <input type="radio" name="gender" value="women"> Women
+      <input type="radio" name="gender" value="men"> Men
+      <br>
+
+      <label>Your Age</label>
+      <select name="age">
+        <option value="18-24">18-24</option>
+        <option value="25-34">25-34</option>
+        <option value="35-44">35-44</option>
+        <option value="45+">45+</option>
+      </select>
+
+      <br>
+
+      <label>What are you looking for?</label>
+      <select name="relationship">
+        <option value="casual">Casual</option>
+        <option value="serious">Serious</option>
+        <option value="chatting">Just Chatting</option>
+      </select>
+    </div>
+
+    <!-- Call to Action Button -->
+    <a href="https://free.onlychat.space//tr?offer_id=63&aff_id=20&sub1=Rakib" class="btn">VIEW MATCHES ➜</a>
+  </div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Real Matches Near You</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      padding: 20px;
+    }
+    .container {
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #6e6394;
+      font-size: 28px;
+    }
+    .sub {
+      color: #555;
+      margin-bottom: 20px;
+    }
+    .profiles {
+      display: flex;
+      justify-content: space-around;
+      margin-bottom: 20px;
+    }
+    .profiles img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+    }
+    .questionnaire {
+      text-align: left;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+    select, input[type="radio"] {
+      margin-bottom: 10px;
+    }
+    .btn {
+      background: #6e6394;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 10px;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn:hover {
+      background-color: #5a4e7f;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Find Real Matches Near You</h1>
+    <p class="sub">Join millions of people looking for their match today!</p>
+
+    <!-- Profiles -->
+    <div class="profiles">
+      <img src="https://placekitten.com/80/80" alt="Profile 1">
+      <img src="https://placekitten.com/80/80" alt="Profile 2">
+      <img src="https://placekitten.com/80/80" alt="Profile 3">
+    </div>
+
+    <!-- Questionnaire -->
+    <div class="questionnaire">
+      <label>Who are you looking for?</label>
+      <input type="radio" name="gender" value="women"> Women
+      <input type="radio" name="gender" value="men"> Men
+      <br>
+
+      <label>Your Age</label>
+      <select name="age">
+        <option value="18-24">18-24</option>
+        <option value="25-34">25-34</option>
+        <option value="35-44">35-44</option>
+        <option value="45+">45+</option>
+      </select>
+
+      <br>
+
+      <label>What are you looking for?</label>
+      <select name="relationship">
+        <option value="casual">Casual</option>
+        <option value="serious">Serious</option>
+        <option value="chatting">Just Chatting</option>
+      </select>
+    </div>
+
+    <!-- Call to Action Button -->
+    <a href="https://free.onlychat.space//tr?offer_id=63&aff_id=20&sub1=Rakib" class="btn">VIEW MATCHES ➜</a>
+  </div>
+
+</body>
+</html>
